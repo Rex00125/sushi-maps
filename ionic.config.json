@@ -1,0 +1,7 @@
+{
+  "name": "sushi-maps",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}

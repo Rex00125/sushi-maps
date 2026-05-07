@@ -1,0 +1,91 @@
+ion-content {
+  --background: #f4f4f4;
+}
+
+/* Filtros */
+.filters {
+  padding: 10px;
+  background: #ffffff;
+  position: relative;
+  z-index: 1000;
+}
+
+/* Formulario */
+.form-box {
+  margin: 10px;
+  padding: 14px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.form-box h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+ion-input,
+ion-textarea {
+  margin-bottom: 10px;
+  --background: #ffffff;
+  --border-radius: 10px;
+  --padding-start: 12px;
+}
+
+/* Coordenadas */
+.coords {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Mapa */
+#map {
+  height: 45vh;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Lista */
+.restaurant-list {
+  padding: 10px;
+}
+
+/* Card */
+.restaurant-card {
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.restaurant-card h3 {
+  margin: 0 0 5px 0;
+}
+
+.restaurant-card p {
+  margin: 3px 0;
+  color: #555;
+}
+
+/* Menú */
+.menu {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+.menu span {
+  display: block;
+  margin-top: 3px;
+}
+
+/* Botones */
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
